@@ -20,11 +20,11 @@ if errorlevel 1 goto :error
 python -m pip install -r requirements.txt
 if errorlevel 1 goto :error
 
-python -m PyInstaller --noconfirm --clean --onefile --windowed --name FeederController --icon assets\sunflower_seed.ico --add-data "assets\sunflower_seed.png;assets" feeder_controller.py
+python build.py
 if errorlevel 1 goto :error
 
 echo.
-echo Build complete: %CD%\dist\FeederController.exe
+echo Build complete: %CD%\dist\FeederController_3Feeders.exe
 pause
 exit /b 0
 
